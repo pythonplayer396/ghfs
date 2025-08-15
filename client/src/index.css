@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 100%);
+  --foreground: hsl(240 10% 3.9%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(240 10% 3.9%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(240 10% 3.9%);
+  --primary: hsl(83 100% 46%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(240 4.8% 95.9%);
+  --secondary-foreground: hsl(240 5.9% 10%);
+  --muted: hsl(240 4.8% 95.9%);
+  --muted-foreground: hsl(240 3.8% 46.1%);
+  --accent: hsl(240 4.8% 95.9%);
+  --accent-foreground: hsl(240 5.9% 10%);
+  --destructive: hsl(0 84.2% 60.2%);
+  --destructive-foreground: hsl(0 0% 98%);
+  --border: hsl(240 5.9% 90%);
+  --input: hsl(240 5.9% 90%);
+  --ring: hsl(83 100% 46%);
+  --chart-1: hsl(12 76% 61%);
+  --chart-2: hsl(173 58% 39%);
+  --chart-3: hsl(197 37% 24%);
+  --chart-4: hsl(43 74% 66%);
+  --chart-5: hsl(27 87% 67%);
+  --radius: 0.5rem;
+  --hypixel-dark: hsl(205 16% 8%);
+  --hypixel-darker: hsl(205 20% 5%);
+  --hypixel-gray: hsl(205 15% 12%);
+  --hypixel-gray-light: hsl(205 12% 18%);
+  --hypixel-green: hsl(83 100% 46%);
+  --hypixel-green-light: hsl(83 100% 55%);
+  --hypixel-orange: hsl(30 100% 55%);
+  --hypixel-orange-light: hsl(30 100% 65%);
+  --hypixel-gold: hsl(45 100% 60%);
+}
+
+.dark {
+  --background: hsl(205 16% 8%);
+  --foreground: hsl(0 0% 98%);
+  --card: hsl(205 15% 12%);
+  --card-foreground: hsl(0 0% 98%);
+  --popover: hsl(205 16% 8%);
+  --popover-foreground: hsl(0 0% 98%);
+  --primary: hsl(83 100% 46%);
+  --primary-foreground: hsl(0 0% 0%);
+  --secondary: hsl(205 12% 18%);
+  --secondary-foreground: hsl(0 0% 98%);
+  --muted: hsl(205 15% 12%);
+  --muted-foreground: hsl(0 0% 63.9%);
+  --accent: hsl(205 12% 18%);
+  --accent-foreground: hsl(0 0% 98%);
+  --destructive: hsl(0 62.8% 30.6%);
+  --destructive-foreground: hsl(0 0% 98%);
+  --border: hsl(205 12% 18%);
+  --input: hsl(205 12% 18%);
+  --ring: hsl(83 100% 46%);
+  --chart-1: hsl(220 70% 50%);
+  --chart-2: hsl(160 60% 45%);
+  --chart-3: hsl(30 80% 55%);
+  --chart-4: hsl(280 65% 60%);
+  --chart-5: hsl(340 75% 55%);
+  --hypixel-dark: hsl(205 16% 8%);
+  --hypixel-darker: hsl(205 20% 5%);
+  --hypixel-gray: hsl(205 15% 12%);
+  --hypixel-gray-light: hsl(205 12% 18%);
+  --hypixel-green: hsl(83 100% 46%);
+  --hypixel-green-light: hsl(83 100% 55%);
+  --hypixel-orange: hsl(30 100% 55%);
+  --hypixel-orange-light: hsl(30 100% 65%);
+  --hypixel-gold: hsl(45 100% 60%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-hypixel-dark text-white font-inter antialiased;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(139, 92, 246, 0.1);
+    border: 1px solid rgba(139, 92, 246, 0.2);
+  }
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-20px); 
+  }
+}
+
+@keyframes glow {
+  from { 
+    box-shadow: 0 0 20px var(--hypixel-green); 
+  }
+  to { 
+    box-shadow: 0 0 30px var(--hypixel-green-light), 0 0 40px var(--hypixel-green-light); 
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite alternate;
+}

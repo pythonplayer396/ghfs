@@ -1,0 +1,86 @@
+Website Brief – Fakepixel Giveaways (FxG)
+Overview
+
+Fakepixel Giveaways (FxG) is a sub-server of the Fakepixel community, dedicated to hosting giveaways for Fakepixel Skyblock coins, in-game items, and ranks.
+The website should present information about our giveaways, staff, booster perks, and carry services in a clear, attractive, and user-friendly way.
+
+Pages & Content
+1. Home
+
+Title: Welcome to Fakepixel Giveaways (FxG)
+Description:
+FxG is your destination for exciting Fakepixel Skyblock giveaways. Whether you’re after coins, rare items, or exclusive ranks, we’ve got something for you. As part of the Fakepixel network, we’re dedicated to creating fun, interactive events and features for our community.
+
+2. Support
+
+Function: Clicking “Support” redirects users to the FxG Support Server.
+
+3. Staff Members
+
+Title: Meet the Team
+Description:
+Our dedicated staff works tirelessly to create fun, fair, and engaging experiences for everyone in FxG.
+(This page will list staff profiles with pictures, usernames, and short bios. You will provide the staff details separately.)
+
+4. Updates
+
+Section A: Booster Perks
+Boosting FxG comes with premium benefits:
+
+Custom Rank – Create a rank with any name, colour, and icon.
+
+Weekly Giveaways – Exclusive giveaways with prizes worth at least 50M coins.
+
+Priority Support – Faster assistance from our staff.
+
+Expedited Payouts – Quick and hassle-free rewards.
+
+Exclusive Discounts – 10% off all carrier services.
+
+Distinct Role Display – Stand out in the server with a separate role display.
+
+(Add a “Learn More” button here – links to a dedicated booster perks page.)
+
+Section B: Carry Services
+If you’re struggling with dungeons or slayer quests, FxG’s professional carriers are here to help – completing runs in under 5 minutes with high accuracy.
+
+Sub-tabs:
+
+Dungeon Carry Pricing – Full list of dungeon floors (Normal & Master Mode) with prices, requirements, and images.
+
+Slayer Carry Pricing – Full list of slayer tiers with prices, requirements, and images.
+
+Dungeon Terms & Conditions and Slayer Terms & Conditions must be displayed under their respective sections.
+
+Important Notes (applies to both)
+
+Bulk Discounts: Special pricing for multiple high-tier carries.
+
+Unlisted Services: Request custom carries via a support ticket.
+
+Survival Responsibility: Refunds will not be issued if you die during a carry.
+
+Support Assistance: Contact us via the FxG Support Server for custom requests or issues.
+
+5. Contact
+
+Description:
+Simple contact form (black-themed).
+Fields: Name, Discord Username, Email, Message.
+When ready, this will connect to a MongoDB database.
+
+Design & Functionality Requirements
+
+Clean, modern, responsive design.
+
+Navigation bar with all pages listed.
+
+Black and purple colour scheme (to match the FxG theme).
+
+Easy-to-read text with icons for visual appeal.
+
+Redirect buttons for “Support Server” and “Boost Now.”
+
+Pricing tables with clear formatting.
+
+Images for each dungeon floor and slayer boss.

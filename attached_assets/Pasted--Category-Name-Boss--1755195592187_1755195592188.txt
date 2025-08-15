@@ -1,0 +1,27 @@
+| Category    | Name / Boss                                                                                                                     | Tier / Floor | Completion Cost | S Cost | S+ Cost |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ------ | ------- |
+| **Slayer**  | Zombie Slayer – Revenant Horror                                                                                                 | Tier 3       | 50K             | –      | –       |
+|             | Zombie Slayer – Revenant Horror                                                                                                 | Tier 4       | 100K            | –      | –       |
+|             | Zombie Slayer – Revenant Horror                                                                                                 | Tier 5       | 500K            | –      | –       |
+|             | Spider Slayer – Tarantula Broodfather                                                                                           | Tier 3       | 100K            | –      | –       |
+|             | Spider Slayer – Tarantula Broodfather                                                                                           | Tier 4       | 200K            | –      | –       |
+|             | Wolf Slayer – Sven Packmaster                                                                                                   | Tier 3       | 50K             | –      | –       |
+|             | Wolf Slayer – Sven Packmaster                                                                                                   | Tier 4       | 100K            | –      | –       |
+|             | Enderman Slayer – Voidgloom Seraph                                                                                              | Tier 2       | 100K            | –      | –       |
+|             | Enderman Slayer – Voidgloom Seraph                                                                                              | Tier 3       | 500K            | –      | –       |
+|             | Enderman Slayer – Voidgloom Seraph                                                                                              | Tier 4       | 1M              | –      | –       |
+|             | Blaze Slayer – Inferno Demonlord                                                                                                | Tier 1       | 500K            | –      | –       |
+|             | Blaze Slayer – Inferno Demonlord                                                                                                | Tier 2       | 1M              | –      | –       |
+|             | Blaze Slayer – Inferno Demonlord                                                                                                | Tier 3       | 2M              | –      | –       |
+|             | Blaze Slayer – Inferno Demonlord                                                                                                | Tier 4       | 5M              | –      | –       |
+| **Dungeon** | Floor 4 – Thorn                                                                                                                 | –            | 500K            | 800K   | 1.5M    |
+|             | Floor 5 – Livid                                                                                                                 | –            | 400K            | 800K   | 1.2M    |
+|             | Floor 6 – Sadan                                                                                                                 | –            | 800K            | 1.6M   | 2.2M    |
+|             | Floor 7 – Maxor, Storm, Goldor, Necron                                                                                          | –            | 4M              | 8M     | 10M     |
+|             | Master Mode 1 – Bonzo                                                                                                           | –            | 300K            | 600K   | 900K    |
+|             | Master Mode 2 – Scarf                                                                                                           | –            | 400K            | 600K   | 800K    |
+|             | Master Mode 3 – The Professor                                                                                                   | –            | 500K            | 1M     | 1.5M    |
+|             | Master Mode 4 – Thorn                                                                                                           | –            | 1.5M            | 3.5M   | 5M      |
+|             | Master Mode 5 – Livid                                                                                                           | –            | 3M              | 5M     | 6M      |
+|             | Master Mode 6 – Sadan                                                                                                           | –            | 7M              | 10M    | 12M     |
+|             | Master Mode 7 – Maxor, Storm, Goldor, Necron, Apex Dragon, Flame Dragon, Ice Dragon, Power Dragon, Soul Dragon, The Wither King | –            | 20M             | 30M    | 40M     |
